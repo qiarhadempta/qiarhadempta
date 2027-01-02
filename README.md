@@ -53,11 +53,11 @@ Performance analysis of NIST's post-quantum signature standards (ML-DSA vs. SLH-
 
 <!-- CRYPTOHACK_START -->
 ![Score](https://img.shields.io/badge/Score-270pts-C9B1FF?style=flat-square)
-![Rank](https://img.shields.io/badge/Rank-%232093-a78bfa?style=flat-square)
+![Rank](https://img.shields.io/badge/Rank-%232095-a78bfa?style=flat-square)
 ![Solved](https://img.shields.io/badge/Solved-19%20challenges-7c5cbf?style=flat-square)
 ![Level](https://img.shields.io/badge/Level-6-c9d1d9?style=flat-square)
 
-> Updated: 02 Jan 2027, 03:58 UTC
+> Updated: 02 Jan 2027, 12:45 UTC
 <!-- CRYPTOHACK_END -->
 
 ---
